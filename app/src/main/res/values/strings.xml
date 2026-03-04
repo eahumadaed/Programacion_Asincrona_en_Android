@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Programación Asíncrona en Android</string>
+    <string name="start_download">Start Download</string>
+    <string name="downloading_progress">Descargando: %1$d%%</string>
+    <string name="downloading_progress_initial">Descargando: 0%</string>
+    <string name="download_completed">¡Descarga completada!</string>
+</resources>
